@@ -38,7 +38,7 @@ Sou desenvolvedor **Full Stack** e estudante de **Ciência da Computação na Un
 ## GitHub em números
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gustavosergio/gustavosergio/output/stats.svg" alt="Projetos originais e linguagens principais dos meus repositórios públicos" width="850" />
+  <img src="https://raw.githubusercontent.com/gustavosergio/gustavosergio/output/stats.svg?v=2" alt="Projetos originais e linguagens principais dos meus repositórios públicos" width="850" />
 </p>
 
 <p align="center"><sub>Dados públicos atualizados diariamente pelo GitHub Actions. As linguagens consideram a linguagem principal de cada repositório original.</sub></p>
