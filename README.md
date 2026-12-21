@@ -30,7 +30,7 @@ Sou desenvolvedor **Full Stack** e estudante de **Ciência da Computação na Un
 | :--- | :--- | :--- | :--- |
 | **🛍️ Dona Sil** | Loja de moda feminina com catálogo, carrinho, finalização pelo WhatsApp e painel de produtos e estoque. | Next.js · TypeScript · Tailwind CSS · Supabase | [Código](https://github.com/gustavosergio/DonaSil) · [Site](https://donasilmodafeminina.com.br) |
 | **Makari Massas** | Site institucional para uma fornecedora de macarrão para yakissoba, com apresentação dos produtos e da região de atendimento. | React | [Código](https://github.com/gustavosergio/makari-massas) · [Site](https://makarimassas.vercel.app/) |
-| **EnergDex** | Pokédex regional desenvolvida como teste técnico para a Merx Energia, com busca, filtros e cadeia evolutiva. | React · TypeScript · Vite · PokéAPI | [Código](https://github.com/gustavosergio/testetecnico-merx) · [Demo](https://energdex-frontend.vercel.app/) |
+| **EnergDex** | Pokédex interativa desenvolvida como teste técnico para a Merx Energia, com busca, filtros e cadeia evolutiva. | React · TypeScript · Vite · PokéAPI | [Código](https://github.com/gustavosergio/testetecnico-merx) · [Demo](https://energdex-frontend.vercel.app/) |
 
 <p align="center">
   <a href="https://github.com/gustavosergio?tab=repositories">Ver todos os repositórios →</a>
